@@ -1,0 +1,43 @@
+Brain Vision Data Exchange Marker File, Version 1.0
+; Exported using pybv 0.8.1
+
+[Common Infos]
+Codepage=UTF-8
+DataFile=sub-2_ses-0_task-imagery_run-1_eeg.eeg
+
+[Marker Infos]
+; Each entry: Mk<Marker number>=<Type>,<Description>,<Position in data points>,
+;             <Size in data points>, <Channel number (0 = marker is related to all channels)>
+;             <Date (YYYYMMDDhhmmssuuuuuu)>
+; Fields are delimited by commas, some fields might be omitted (empty).
+; Commas in type or description text are coded as "\1".
+Mk1=Stimulus,S  2,5723,1,0
+Mk2=Stimulus,S  1,11332,1,0
+Mk3=Stimulus,S  1,16912,1,0
+Mk4=Stimulus,S  1,22464,1,0
+Mk5=Stimulus,S  2,27730,1,0
+Mk6=Stimulus,S  1,33039,1,0
+Mk7=Stimulus,S  2,38388,1,0
+Mk8=Stimulus,S  1,43710,1,0
+Mk9=Stimulus,S  1,49076,1,0
+Mk10=Stimulus,S  2,54408,1,0
+Mk11=Stimulus,S  1,59784,1,0
+Mk12=Stimulus,S  2,65207,1,0
+Mk13=Stimulus,S  1,70853,1,0
+Mk14=Stimulus,S  2,76471,1,0
+Mk15=Stimulus,S  2,82061,1,0
+Mk16=Stimulus,S  1,87363,1,0
+Mk17=Stimulus,S  1,92705,1,0
+Mk18=Stimulus,S  1,98276,1,0
+Mk19=Stimulus,S  1,103563,1,0
+Mk20=Stimulus,S  2,109147,1,0
+Mk21=Stimulus,S  1,114702,1,0
+Mk22=Stimulus,S  2,120228,1,0
+Mk23=Stimulus,S  1,125797,1,0
+Mk24=Stimulus,S  2,131335,1,0
+Mk25=Stimulus,S  2,136587,1,0
+Mk26=Stimulus,S  2,141882,1,0
+Mk27=Stimulus,S  2,147404,1,0
+Mk28=Stimulus,S  2,152899,1,0
+Mk29=Stimulus,S  1,158431,1,0
+Mk30=Stimulus,S  2,163938,1,0
