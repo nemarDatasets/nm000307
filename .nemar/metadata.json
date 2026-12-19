@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Perdikis2018: CNBI EPFL Cybathlon BCI-race motor-imagery dataset",
-  "description": "EEG recordings from two tetraplegic pilots of team Brain Tweakers (CNBI, EPFL) during longitudinal motor-imagery BCI training for the Cybathlon 2016 BCI race. This BIDS release contains cue-based offline calibration runs with three classes (both hands, both feet, rest), recorded with 16 EEG channels at 512 Hz. The data were used to drive an avatar in the BrainRunners game and support research on mutual learning in BCI users with spinal cord injury.",
-  "methods_description": "16-channel EEG was recorded at 512 Hz with a g.USBamp amplifier (Ag/AgCl sensors) from two participants with chronic spinal cord injury. Cue-based trials of kinesthetic motor imagery (both hands, both feet, rest) with visual feedback were pooled across several recording days as runs of a single session.",
+  "description": "EEG recordings from two tetraplegic pilots of team Brain Tweakers (CNBI, EPFL) collected during longitudinal motor-imagery BCI training for the Cybathlon 2016 BCI race. The dataset contains cue-based offline calibration runs of three classes (both hands, both feet, rest), recorded with 16 EEG channels at 512 Hz. It supports research on BCI learning and control of the BrainRunners game avatar by users with spinal cord injury.",
+  "methods_description": "16-channel EEG (Fz, FC3-FC4, C3-C4, CP3-CP4 and neighbours) was recorded with a g.USBamp amplifier at 512 Hz using Ag/AgCl sensors. Participants performed cued kinesthetic motor imagery of both hands, both feet, or rest, with 1 s cues and 4 s imagery periods, and visual feedback. Runs spanned several recording days per pilot and are pooled as a single session.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -73,7 +73,7 @@
     "eeg"
   ],
   "sizes": [
-    "5.02 GB (1173 files)"
+    "5.49 GB (1237 files)"
   ],
   "formats": [
     ".TXT",
@@ -94,5 +94,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "5a2cc9286bc5aedcdbead53f3784b9124abede0c608d181ac46105aff182e809"
+  "source_hash": "ec9da047eb29d9bddf80c0a9fde7b7f5157fc2ace13c3dfb5e28dbab993ecca3"
 }
