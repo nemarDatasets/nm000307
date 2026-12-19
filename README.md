@@ -153,3 +153,7 @@ Verbatim from the source:
 > This study has been approved by the Cantonal Committee of Vaud (VD, Switzerland) for ethics in human research (CER-VD) under protocol number PB_2017–00295 (20/15 CCVEM).
 
 Source: cached paper .paper-audit/Perdikis2018/paper-10_1371_journal_pbio_2003787.txt (Perdikis et al. 2018, PLoS Biol., DOI 10.1371/journal.pbio.2003787).
+
+## Version 1.1.0 (2026-12-19)
+
+Rebuilt BIDS recordings in lossless IEEE-754 float32 BrainVision (`.vhdr`/`.vmrk`/`.eeg`) format using MOABB develop (`ffc83b78`): Fixes the +1.0 s interval[0] event onset shift present in v1.0.0 and stores all EEG signals losslessly as IEEE-754 float32 BrainVision without 1-second EDF/BDF record padding. Existing `sourcedata/` files and `participants.tsv` entries are preserved; prior v1.0.0 `*_scans.tsv` tables are archived under `sourcedata/scans-1.0.0/`.

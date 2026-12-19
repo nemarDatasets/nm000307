@@ -30,7 +30,7 @@
       "CodeURL": "https://github.com/NeuroTechX/moabb",
       "Name": "moabb",
       "Description": "Mother of All BCI Benchmarks",
-      "Version": "1.8.0dev0"
+      "Version": "1.8.0"
     }
   ],
   "SourceDatasets": [
@@ -46,5 +46,5 @@
   "EthicsApprovals": [
     "Approved by the Swiss Cantonal Committee of Vaud for ethics in human research (CER-VD), protocol number PB_2017–00295 (20/15 CCVEM). Informed consents were signed in accordance with the Declaration of Helsinki (Perdikis et al. 2018, PLoS Biology, DOI 10.1371/journal.pbio.2003787)."
   ],
-  "Version": "1.0.0"
+  "Version": "1.1.0"
 }
