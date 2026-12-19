@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Perdikis2018: CNBI EPFL Cybathlon BCI-race motor-imagery dataset",
-  "description": "EEG recordings from two tetraplegic pilots of team Brain Tweakers (CNBI, EPFL) during longitudinal motor-imagery BCI training for the Cybathlon 2016 BCI race. The dataset contains 16-channel EEG from cue-based offline calibration runs with three classes (both hands, both feet, rest), recorded at 512 Hz. It was re-released in BIDS format from the original Zenodo deposit via MOABB.",
-  "methods_description": "16-channel EEG (Fz, FC3-FC4, C3-C4, CP3-CP4, etc.) was recorded with a g.USBamp amplifier (g.tec) using Ag/AgCl sensors at 512 Hz. Pilots performed cued kinesthetic motor imagery of both hands, both feet, or rest (4 s imagery after a 1 s cue) to control an avatar in the BrainRunners game. Runs were pooled across several recording days per pilot as a single session.",
+  "description": "EEG recordings from two tetraplegic pilots of team Brain Tweakers (CNBI, EPFL) during longitudinal motor-imagery BCI training for the Cybathlon 2016 BCI race. This BIDS release contains cue-based offline calibration runs with three classes (both hands, both feet, rest), recorded with 16 EEG channels at 512 Hz. The data were used to drive an avatar in the BrainRunners game and support research on mutual learning in BCI users with spinal cord injury.",
+  "methods_description": "16-channel EEG was recorded at 512 Hz with a g.USBamp amplifier (Ag/AgCl sensors) from two participants with chronic spinal cord injury. Cue-based trials of kinesthetic motor imagery (both hands, both feet, rest) with visual feedback were pooled across several recording days as runs of a single session.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -23,17 +23,13 @@
       "term": "motor imagery"
     },
     {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+      "term": "brain-computer interface"
     },
     {
       "term": "Cybathlon"
     },
     {
-      "term": "Spinal Cord Injuries",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D013119"
+      "term": "spinal cord injury"
     },
     {
       "term": "tetraplegia"
@@ -83,7 +79,7 @@
     ".TXT",
     ".csv",
     ".csv#",
-    ".edf",
+    ".eeg",
     ".gdf",
     ".json",
     ".log",
@@ -91,10 +87,12 @@
     ".md",
     ".tsv",
     ".txt",
+    ".vhdr",
+    ".vmrk",
     ".xml",
     ".yaml",
     ".yml",
     ".zip"
   ],
-  "source_hash": "371aed8ae16ca4f990546776caacdfce3ca1a8359a00bcc7f71059ec3e19748b"
+  "source_hash": "5a2cc9286bc5aedcdbead53f3784b9124abede0c608d181ac46105aff182e809"
 }
